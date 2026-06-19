@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> Heads and Tail</title>
+  </head>
+
+  <body>
+    <p> GUESS HEAD Or TAIl</p>
+
+    <button onclick="guess('head');"> HEAD </button>
+
+    <button onclick="guess('tail')"> TAIL</button>
+
+    
+
+
+
+
+
+    <script>
+
+      function comMove(){
+          const randomNum=Math.random(); 
+      let comGuess='';
+
+      if(randomNum>0 && randomNum<0.5){
+        comGuess='head';
+      }
+
+      else {
+        comGuess='tail';
+      }
+      return comGuess;
+      
+
+      }
+
+
+      function guess(pMove){
+        const comGuess=comMove();
+        let result='';
+        if(pMove==='head'){
+
+        if(comGuess==='head'){
+          result='you guessed right Congrats!';
+
+        }
+        else if(comGuess==='tail'){
+          result='you guessed Wrong';
+         }
+         }
+
+
+         if(pMove==="tail"){
+
+          if(comGuess==='tail'){
+            result='you guessed right Congrats!';
+          }
+
+          if(comGuess==='head'){
+            result='you guessed right Congrats!';
+          }
+         }
+
+         alert(`You guessed ${pMove} . computer guessed ${comGuess}.
+         and the result is ${result}`)
+
+
+      }
+      
+    </script>
+  </body>
+
+
+</html>
